@@ -5,8 +5,8 @@ https://github.com/Aholicknight/Cruelty-Squad-Save-Editor/assets/7843719/7760451
 This Python program edits the Cruelty Squad save file located in `%APPDATA%\Godot\app_userdata\Cruelty Squad`. The save editor has options to edit such as:
 
 * Level unlock
-* Unlock all weapons at once
-* Unlock/lock all implants at once
+* Edit weapons (unlock/lock specific weapons individually or in batches, search by name, unlock all weapons, or reset to starter weapons)
+* Edit implants (unlock/lock specific implants individually or in batches, filter by slot or search by name, unlock all or lock all implants)
 * Edit money
 * Edit difficulty (Divine Light, Flesh Automation, Power In Misery, Hope Eradicated)
 * Change LIFE/DEATH Symbol
